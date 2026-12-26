@@ -1,2 +1,3 @@
 0-bring_me_home: changes to the home directory
 1-listfiles: lists the files in the current directory
+2-listmorefiles:displays directory contens including hidden ones in long format
